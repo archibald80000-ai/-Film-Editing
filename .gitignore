@@ -1,0 +1,21 @@
+# 私有素材不入库
+public/shots/
+public/bgm.mp3
+public/qr.png
+public/img/
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.aac
+*.srt.bak
+
+# 工程产物
+node_modules/
+dist/
+build/
+.out/
+__pycache__/
+*.pyc
+*.log
+.DS_Store
