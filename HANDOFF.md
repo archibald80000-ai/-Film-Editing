@@ -8,8 +8,12 @@
 
 ## 当前状态
 
-- 默认分支：`main`；内容为品牌事实、剪辑 SOP、案例复盘、模板、脚本与可挂载技能。
-- 旧的 Remotion issue 命名分支与发布标签仍残留在远端引用上，不影响 main 阅读；清理后需在 Gitee 设置页触发仓库 GC 回收体积。
+- 默认分支：`main`；内容为品牌事实、剪辑 SOP、案例复盘、模板、脚本与可挂载技能，共 34 个文件，两端 main 均为提交 `a4d5086`。
+- Gitee 旧 Remotion 分支（557 个）与标签（941 个）已通过网页接口全部删除，远端仅余 `main`。
+- **遗留问题（2026-12-01）**：旧 Remotion pack 对象尚未被 Gitee 服务端 GC 回收，仓库仍约 4.39GB、超过 1GB 配额，仓库被屏蔽、git 推拉锁定，网页解除屏蔽次数已用尽。解除方式二选一：
+  1. 到 Gitee 反馈仓库 `oschina/git-osc` 提单，申请人工服务端 GC 或临时放行一次瘦身推送；
+  2. 删除该仓库后用同名 `film-editing` 重建，再从备份推送 KB。
+- 备份：GitHub `archibald80000-ai/-Film-Editing` main 与本机 `film-editing-kb/` 目录均为完整 KB，重建时直接复用。
 - 另有仓库 `archibald80000/moni-ceshi` 与本库无关，不要改动。
 
 ## 日常维护约定
