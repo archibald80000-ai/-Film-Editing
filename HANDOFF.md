@@ -8,8 +8,9 @@
 
 ## 当前状态
 
-- 默认分支：`main`；内容为品牌事实、剪辑 SOP、案例复盘、模板、脚本与可挂载技能，共 34 个文件，两端 main 均为提交 `a4d5086`。
-- Gitee 旧 Remotion 分支（557 个）与标签（941 个）已通过网页接口全部删除，远端仅余 `main`。
+- 默认分支：`main`；内容为品牌事实、剪辑 SOP、案例复盘、模板、脚本与可挂载技能，共 34 个文件；GitHub main 最新提交 `a2df8ff`，Gitee main 停在 `a4d5086`（屏蔽未同步）。
+- 归档分支 `remotion-project`：本机自有 Remotion 剪辑工程源码（4 个 composition：Brand30 / JiYangJiaStory / JiYangJiaReal / JishaoEdit），不含原片、配音、BGM、字体、logo、二维码、成片等私有素材；已推到 GitHub，Gitee 解除屏蔽后需同步该分支。工程本地目录 `../jiyangjia-video/`。
+- Gitee 旧 Remotion 分支（557 个）与标签（941 个）已通过网页接口全部删除；上游 Remotion 框架源码仍在父仓库 `remotion-dev/remotion`，需要时可重新拉取。
 - **遗留问题（2026-12-01）**：旧 Remotion pack 对象尚未被 Gitee 服务端 GC 回收，仓库仍约 4.39GB、超过 1GB 配额，仓库被屏蔽、git 推拉锁定，网页解除屏蔽次数已用尽。解除方式二选一：
   1. 到 Gitee 反馈仓库 `oschina/git-osc` 提单，申请人工服务端 GC 或临时放行一次瘦身推送；
   2. 删除该仓库后用同名 `film-editing` 重建，再从备份推送 KB。
